@@ -1,6 +1,12 @@
 <img width="720" alt="在 DSH 右栏浏览器里点选网页元素，右侧是修改框与调色板" src="assets/screenshots/01-picker-and-styles.png" />
 
-# dsh-element-ref · 元素引用
+
+
+课程演示 修改
+
+
+
+# dsh-element-ref ·File: 课程答疑/1219课程答疑/[1219-课程答疑.md](http://1219-课程答疑.md) Source:… 元素引用
 
 **在 DSH 右栏浏览器里点一下网页元素，告诉模型「改这里」，它就知道改哪儿。**
 
