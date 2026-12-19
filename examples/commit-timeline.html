@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>提交时间线示例</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f6fa; color: #20263a; font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 680px; margin: 64px auto; padding: 0 24px; }
+    h1 { margin-bottom: 4px; font-size: 30px; }
+    .intro, time, .hash { color: #69718a; }
+    ol { margin: 32px 0; padding: 0 0 0 28px; border-left: 2px solid #d9dff0; list-style: none; }
+    li { position: relative; margin-bottom: 20px; padding: 18px 20px; background: white; border: 1px solid #e5e9f2; border-radius: 12px; }
+    li::before { content: ''; position: absolute; top: 26px; left: -36px; width: 12px; height: 12px; border: 2px solid #f5f6fa; border-radius: 50%; background: #6177dc; }
+    h2 { margin: 4px 0; font-size: 18px; }
+    p { margin: 4px 0; }
+    .hash { font-family: monospace; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>提交时间线</h1>
+    <p class="intro">示例数据，展示项目的几次更新。</p>
+    <ol>
+      <li><time datetime="2026-12-19">2026 年 12 月 19 日</time><h2>更新项目说明</h2><p>调整 README 中的文字。</p><span class="hash">示例 · a1b2c3d</span></li>
+      <li><time datetime="2026-12-17">2026 年 12 月 17 日</time><h2>优化使用体验</h2><p>改进页面交互和显示效果。</p><span class="hash">示例 · e4f5a6b</span></li>
+      <li><time datetime="2026-12-15">2026 年 12 月 15 日</time><h2>创建项目</h2><p>添加项目的基础文件。</p><span class="hash">示例 · c7d8e9f</span></li>
+    </ol>
+  </main>
+</body>
+</html>
